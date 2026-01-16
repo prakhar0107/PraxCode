@@ -1,0 +1,7 @@
+{
+  "name": "Baby Buddy Pro",
+  "description": "A comprehensive newborn activity tracker with AI-powered insights, medical document management, and vaccination reminders.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
